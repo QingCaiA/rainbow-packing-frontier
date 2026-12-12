@@ -1,0 +1,5 @@
+4096 four-row patterns, counts without modeled exchange by weight [(0, 1), (1, 12), (2, 66), (3, 220), (4, 483), (5, 696), (6, 618), (7, 288), (8, 51)]
+K6, complete enumeration up to colour names for >=12 colours [(12, 106470), (13, 4550), (14, 105), (15, 1)]
+Direct checks of the two lower constructions 64
+Additional random tests (seed 7318053) 1200
+PASS experimental checks only
